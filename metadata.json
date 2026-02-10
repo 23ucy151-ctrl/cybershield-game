@@ -1,0 +1,8 @@
+{
+  "name": "CyberShield: The Ultimate Security Awareness Game",
+  "description": "An immersive, AI-powered cybersecurity training platform featuring phishing simulators, social engineering challenges, and interactive missions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
